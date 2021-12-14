@@ -63,7 +63,7 @@ Sometimes, a pre-release version might leap to another pre-release version with 
 
 **Releases: Major and Minor**
 
-Except for patches, a release tag should only be created if there is an existing, stable pre-release tag there. So for example, if the tag `v1.0.1-rc` is there, then we are ready to release, and the release version would be `v1.0.1`.
+Except for patches, a release tag should only be created if there is an existing, stable pre-release tag there. So for example, if the tag `v2.3.0-rc` is there, then we are ready to release, and the release version would be `v2.3.0`.
 
 **Releases: Patch**
 
