@@ -42,6 +42,12 @@ Our [CHANGELOG.md](https://github.com/ColmBhandal/CsharpExtras/blob/develop/CHAN
 
 Note: the GitHub release creation mechanism automatically includes changelog notes since the last release in the description of a release.
 
+When a release version is created, the changelog should be updated. This only applies to release versions, not pre-releases. In the case of major/minor releases:
+1. The [Unreleased] section should be changed to the version that's being released
+1. A new empty [Unreleased] section should be added
+
+In the case of a patch release, a new section should be added where that patch release belongs in terms of semantic version ordering. So for example, the section patch release `1.0.4` should go between sections `1.0.3` and the next version e.g. `2.0.0`. The date in the section title should be the date of the release. Note: this implies that for patch versions, the dates may not be ordered in the changelog file. Rather, the file is ordered by semantic version.
+
 # Releasing a New Version
 
 Releases are managed by the project admins. The following steps are for admins only.
@@ -70,11 +76,15 @@ Major releases should only be launched after an analysis the existing codebase a
 
 All breaking-change issues should be closed before any major release is done. This means the issues should either be implemented or closed without implementation for some other reason.
 
+The changelog must be updated for a major release- see above.
+
 ## Minor Release
 
 There does not need to be an existing pre-release version before releasing a minor version release. E.g. we can release `1.4.0` straight after `1.3.2` without creating any pre-releases in-between, as long we're confident that the code is stable.
 
 As per semantic versioning, a minor release should be fully backwards compatible with the previous minor release. E.g. functionality can be added and bugfixes applied, but there should be no breaking changes. A breaking change inadvertently introduced to a minor release should be later fixed with a patch release - this should also be propagated to all downstream minor releases.
+
+The changelog must be updated for a minor release- see above.
 
 ## Releases: Patch
 
@@ -85,4 +95,4 @@ Patch versions should be applied to a previous released version. So in this case
 
 The commit you want to tag with the patch version in this case is the commit that was merged into develop **not** develop itself (which may contain unreleased/breaking changes).
 
-
+The changelog must be updated for a patch release- see above.
