@@ -36,6 +36,12 @@ Examples:
 * Suppose our latest version is `1.0.1-alpha.2`, and suppose we are 54 commits ahead of that tag. Then the build will stamp a version of `1.0.1-alpha.2.54`. 
 * Suppose our latest version is `2.5.3`, and suppose we are 3 commits ahead of that tag. Then the build will stamp a version of `2.5.3.3`. 
 
+# Track Version Increments with the Changelog
+
+Our [CHANGELOG.md](https://github.com/ColmBhandal/CsharpExtras/blob/develop/CHANGELOG.md) file should be used to determine the next version increment. BREAKING changes should be logged as BREAKING and will require a major version update on the next release. Otherwise, the next release will be a minor increment, except for patch releases.
+
+Note: the GitHub release creation mechanism automatically includes changelog notes since the last release in the description of a release.
+
 # Releasing a New Version
 
 Releases are managed by the project admins. The following steps are for admins only.
