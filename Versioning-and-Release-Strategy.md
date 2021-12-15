@@ -52,7 +52,12 @@ In the case of a patch release, a new section should be added where that patch r
 
 Releases are managed by the project admins. The following steps are for admins only.
 
-While test versions are unreleased and are applied automatically by the CI/CD build, pre-release and release versions must be added manually. To release a new version, use the [GitHub releases](https://github.com/ColmBhandal/CsharpExtras/releases) feature to create a new release. If it's a pre-release, then select that checkbox on the GitHub page.
+While test versions are unreleased and are applied automatically by the CI/CD build, pre-release and release versions must be added manually. To release a new version, follows these steps:
+1. First, follow the specific steps for the type or release you're creating - see below. This guidance will help you choose your tag and also will specify any actions that need to happen prior to doing the release
+1. Use the [GitHub releases](https://github.com/ColmBhandal/CsharpExtras/releases) feature to create a new release. If it's a pre-release, then select that checkbox on the GitHub page.
+1. Preview the release
+1. Release the release - this will create a new tag
+1. The new tag should kick off a build - copy over the NuGet package of that build to this release
 
 ## First Pre-release After Release
 
