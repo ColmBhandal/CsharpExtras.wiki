@@ -40,7 +40,7 @@ Examples:
 
 Our [CHANGELOG.md](https://github.com/ColmBhandal/CsharpExtras/blob/develop/CHANGELOG.md) file should be used to determine the next version increment. BREAKING changes should be logged as BREAKING and will require a major version update on the next release. Otherwise, the next release will be a minor increment, except for patch releases.
 
-Note: the GitHub release creation mechanism automatically includes changelog notes since the last release in the description of a release.
+Note: the GitHub release creation mechanism automatically includes notes similar to the change log - it seems to be a list of all PR titles since the last release.
 
 When a release version is created, the changelog should be updated. This only applies to release versions, not pre-releases. In the case of major/minor releases:
 1. The [Unreleased] section should be changed to the version that's being released
