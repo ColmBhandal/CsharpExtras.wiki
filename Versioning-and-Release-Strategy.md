@@ -22,6 +22,8 @@ Versions are in the `x.y.z` format where `x` is the major version, `y` is the mi
 
 Pre-release versioning largely follows the [Pre-Release Versions in NuGet Guidance](https://docs.microsoft.com/en-us/nuget/create-packages/prerelease-packages) and the [semantic versioning specification](https://semver.org/).
 
+They will be of the form `x.y.z-LABEL.w`. The `LABEL` will be an indicator of stability, and the `w` will just be a number that differentiates subsequent pre-release versions.
+
 ## Version Tracking: Release & Pre-Release
 
 This project uses git tags to track versions for releases and pre-releases. The tags are all prefixed with 'v' i.e. they will be in the form `vx.y.z` (e.g. `v1.0.0`).
