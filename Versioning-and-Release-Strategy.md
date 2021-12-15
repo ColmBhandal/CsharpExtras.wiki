@@ -22,7 +22,7 @@ Versions are in the `x.y.z` format where `x` is the major version, `y` is the mi
 
 Pre-release versioning largely follows the [Pre-Release Versions in NuGet Guidance](https://docs.microsoft.com/en-us/nuget/create-packages/prerelease-packages) and the [semantic versioning specification](https://semver.org/).
 
-They will be of the form `x.y.z-LABEL.w`. The `LABEL` will be an indicator of stability, and the `w` will just be a number that differentiates subsequent pre-release versions.
+They will be of the form `x.y.z-LABEL.w`. The `LABEL` will be an indicator of stability e.g. `alpha`, `beta` etc., and the `w` will just be a number that differentiates subsequent pre-release versions.
 
 ## Version Tracking: Release & Pre-Release
 
@@ -33,8 +33,8 @@ This project uses git tags to track versions for releases and pre-releases. The 
 These versions are not released. They are simply auto-generated versions that are stamped to the published NuGet packages of various builds so that somebody can download manually & differentiate versions from one another. A test version will simply look for the most recent release or pre-release tag and then suffix that with a dot and then the number of commits between that and the HEAD of the repo. Like pre-release versions, there is no semantic versioning or meaning to this number. It's just there to differentiate different NuGet packages that are archived as part of the CI/CD build.
 
 Examples:
-* Suppose our latest tag is `1.0.1-alpha.2`, and suppose we are 54 commits ahead of that tag. Then the build will stamp a version of `1.0.1-alpha.2.54`. 
-* Suppose our latest tag is `2.5.3`, and suppose we are 3 commits ahead of that tag. Then the build will stamp a version of `2.5.3.3`. 
+* Suppose our latest version is `1.0.1-alpha.2`, and suppose we are 54 commits ahead of that tag. Then the build will stamp a version of `1.0.1-alpha.2.54`. 
+* Suppose our latest version is `2.5.3`, and suppose we are 3 commits ahead of that tag. Then the build will stamp a version of `2.5.3.3`. 
 
 # Releasing a New Version
 
@@ -44,7 +44,7 @@ While test versions are unreleased and are applied automatically by the CI/CD bu
 
 ## First Pre-release After Release
 
-If you are creating the first pre-release after an existing release, then the pre-release should always be for the next release. Pre-releases shouldn't be created for patches, so either the major or minor version of the semantic version should be incremented. So for example, if the existing version is `1.0.1`, then our pre-release version would either be `1.1.0-alpha.0` for a targeted minor release or `2.0.0-alpha.0` for a targeted major release.
+If you are creating the first pre-release after an existing release, then the pre-release should always be for the next release. As of 2021-12-15, we don't see the need to create pre-releases for patches, so either the major or minor version of the semantic version should be incremented. So for example, if the existing version is `1.0.1`, then our pre-release version would either be `1.1.0-alpha.0` for a targeted minor release or `2.0.0-alpha.0` for a targeted major release.
 
 ## Subsequent Pre-releases
 
