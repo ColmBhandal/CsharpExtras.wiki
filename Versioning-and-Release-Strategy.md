@@ -60,6 +60,7 @@ While test versions are unreleased and are applied automatically by the CI/CD bu
 1. Preview the release
 1. Release the release - this will create a new tag
 1. The new tag should kick off a build - copy over the NuGet package of that build to this release. If this does not happen, then just run the workflow manually. Note: the workflow will need to run _after_ the tag is applied so that the tag gets stamped to the NuGet package. So even if there is an existing automated-workflow build for the given commit, the workflow should be run again after tagging so that the NuGet package has the correct tag.
+1. Upload the NuGet package to Nuget & point at the README this GitHub repo for the package description. Note: you need to use the raw README, not the "blob" version.
 
 ## First Pre-release After Release
 
