@@ -55,6 +55,8 @@ Releases are managed by the project admins. The following steps are for admins o
 While test versions are unreleased and are applied automatically by the CI/CD build, pre-release and release versions must be added manually. To release a new version, follows these steps:
 1. First, follow the specific steps for the type or release you're creating - see below. This guidance will help you choose your tag and also will specify any actions that need to happen prior to doing the release
 1. Use the [GitHub releases](https://github.com/ColmBhandal/CsharpExtras/releases) feature to create a new release. If it's a pre-release, then select that checkbox on the GitHub page.
+    1. Click on the button to auto-generate release notes
+    1. Create a tag or choose one if you've already created the tag for this release
 1. Preview the release
 1. Release the release - this will create a new tag
 1. The new tag should kick off a build - copy over the NuGet package of that build to this release. If this does not happen, then just run the workflow manually. Note: the workflow will need to run _after_ the tag is applied so that the tag gets stamped to the NuGet package. So even if there is an existing automated-workflow build for the given commit, the workflow should be run again after tagging so that the NuGet package has the correct tag.
