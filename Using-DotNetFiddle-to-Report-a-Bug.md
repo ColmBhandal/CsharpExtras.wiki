@@ -1,4 +1,4 @@
-All reported bugs should include a link to a DotNetFiddle code snippet reproducing the issue. The code should clearly demonstrate what the issue is by reproducing it and adding comments where necessary to annotate where the code is failing and what the expectation is. One suggestion for the code snippet is to divide it into two sections:
+All reported bugs should include a link to a [DotNetFiddle](https://dotnetfiddle.net/) code snippet reproducing the issue. The code should clearly demonstrate what the issue is by reproducing it and adding comments where necessary to annotate where the code is failing and what the expectation is. One suggestion for the code snippet is to divide it into two sections:
 * Arrange: in this section build the objects necessary for reproducing the bug
 * Reproduce: here, reproduce the bug and add a comment about how the code is behaving vs. how you expect it to behave.
 
