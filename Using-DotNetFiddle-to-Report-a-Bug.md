@@ -6,7 +6,7 @@ NB: The version of the C# Extras NuGet package chosen in the DotNetFiddle code s
 
 # Example
 
-[Here](https://dotnetfiddle.net/fjKQCC) is an example of a DotNetFiddle reproduction for this issue: https://github.com/ColmBhandal/CsharpExtras/issues/106. The code is below:
+[Here](https://dotnetfiddle.net/cGD6mE) is an example of a DotNetFiddle reproduction for this issue: https://github.com/ColmBhandal/CsharpExtras/issues/106. The code is below:
 
 		var api = new CsharpExtrasApi();		
 		//Arrange
