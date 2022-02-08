@@ -1,17 +1,19 @@
-All reported bugs should include a link to a [DotNetFiddle](https://dotnetfiddle.net/) code snippet reproducing the issue. The code should clearly demonstrate what the issue is by reproducing it. If necessary, comments should be added to annotate where the code is failing and what the expectation is. If possible, the code should be structured as a unit test, with the "GIVEN, WHEN, THEN" naming structure, and following the [AAA](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/) test pattern as follows:
+All reported bugs should include a link to a [DotNetFiddle](https://dotnetfiddle.net/) code snippet reproducing the issue. The code should clearly demonstrate what the issue is by reproducing it. If necessary, comments should be added to annotate where the code is failing and what the expectation is. If possible, the code should be structured as a unit test following the [AAA](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/) test pattern as follows:
 * Arrange: in this section build the objects necessary for reproducing the bug
 * Act: Do the action that is causing the bug
 * Assert: Assert that some condition holds
+
+Note: sometimes it's not possible to have 3 separate phases and 2 or more phases need to be merged e.g. when you are asserting that some action throws an exception, usually the "Act" and "Assert" phases are merged.
 
 Given that you are reporting a bug, the assert should throw an exception, demonstrating that the code isn't behaving as expected. Also, to facilitate easy translation of your bug report into a unit test, it's advisable to structure your code just like a test would be structured, including the naming convention of `GIVEN_X_WHEN_Y_THEN_Z`.
 
 See the example below & use it if you like as a starting point to report your bug.
 
-NB: The version of the C# Extras NuGet package chosen in the DotNetFiddle code snippet should be the same as the version for which you are reporting the bug.
+NB: The version of the C# Extras NuGet package chosen in the DotNetFiddle code snippet should be the same as the version for which you are reporting the bug. This means you may need to change the C# Extras version from the below example if it isn't the version for which you're reporting the bug.
 
 # Example
 
-[Here](https://dotnetfiddle.net/KH0UHY) is an example of a DotNetFiddle reproduction for this issue: https://github.com/ColmBhandal/CsharpExtras/issues/134. The code is below. Notice how the code is structured as a unit test. Note: you need to use the ``NUnit`` package here to do the assert.
+[Here](https://dotnetfiddle.net/KH0UHY) is an example of a DotNetFiddle reproduction for [this issue](https://github.com/ColmBhandal/CsharpExtras/issues/134). The code is below. Notice how the code is structured as a unit test. Note: you need to use the ``NUnit`` package here to do the assert.
 
 	using System;
 	using CsharpExtras.Api;
