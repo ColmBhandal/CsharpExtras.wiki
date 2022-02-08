@@ -43,3 +43,19 @@ NB: The version of the C# Extras NuGet package chosen in the DotNetFiddle code s
 		}
 	}
 
+Note: the ``Main`` method is necessary as an entry point for DotNetFiddle, hence the separation of the code into two methods.
+
+Running this code results in the below output. The assertion exception thrown demonstrates the bug:
+
+	Unhandled exception. NUnit.Framework.AssertionException:   Expected string length 0 but was 25. Strings differ at index 0.
+	  Expected: <string.Empty>
+	  But was:  "Initial Non-default value"
+	  -----------^
+
+	   at NUnit.Framework.Assert.ReportFailure(String message)
+	   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+	   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+	   at NUnit.Framework.Assert.AreEqual(Object expected, Object actual)
+	   at Program.GIVEN_SparseArray_WHEN_SetToDefault_THEN_GetReturnsDefault()
+	   at Program.Main()
+	Command terminated by signal 6
