@@ -2,3 +2,4 @@ On this page are linked examples of this library in use via the online C# execut
 
  * [Curry Dictionary](https://dotnetfiddle.net/nb1fY1)
  * [2D One-Based Array](https://dotnetfiddle.net/dXsezb)
+ * [Random String Generator](https://dotnetfiddle.net/8Uzc6P)
