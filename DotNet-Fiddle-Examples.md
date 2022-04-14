@@ -4,3 +4,5 @@ On this page are linked examples of this library in use via the online C# execut
  * [2D One-Based Array](https://dotnetfiddle.net/dXsezb)
  * [Random String Generator](https://dotnetfiddle.net/tWJOLE)
  * [(WIP!) Galton-Watson Branching with Trees](https://dotnetfiddle.net/IgITnO)
+
+NB: Don't add any more examples until the above are under version control - and thenceforth ensure all examples are under version control. See [issue 142](https://github.com/ColmBhandal/CsharpExtras/issues/142) for more.
